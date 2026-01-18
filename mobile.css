@@ -1,0 +1,19 @@
+
+@media (max-width: 768px) {
+  body { font-size: 14px; }
+  .sidebar {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 60px;
+    display: flex; justify-content: space-around; align-items: center; z-index: 1000;
+  }
+  .nav-item span { display: none; }
+  .main-content { padding-bottom: 80px; }
+  .products-grid, .products-select-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .product-card, .client-card { flex-direction: column; }
+  .client-contact { flex-direction: column; gap: 6px; }
+  .modal-content { width: 100%; height: 100%; border-radius: 0; }
+  .cart-container {
+    position: fixed; bottom: 60px; left: 0; right: 0;
+    max-height: 40vh; overflow-y: auto; background: #fff; border-top: 1px solid #ddd;
+  }
+  button { min-height: 44px; font-size: 14px; }
+}
